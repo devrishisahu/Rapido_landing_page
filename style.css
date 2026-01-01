@@ -456,3 +456,237 @@ hr {
     color: #808080;
 
 }
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+@media (max-width: 992px) {
+
+    nav {
+        padding: 0 5%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        display: none;
+        font-size: 16px;
+        padding-left: 0;
+    }
+
+    header {
+        height: auto;
+    }
+}
+
+
+@media (max-width: 992px) {
+
+    .section-1 {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .section-1 h1 {
+        font-size: 34px;
+        text-align: center;
+    }
+
+    .section-1 .inputs {
+        width: 90%;
+        height: 60px;
+    }
+
+    .section-1 button {
+        width: 90%;
+        height: 65px;
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .section-1 h1 {
+        font-size: 26px;
+    }
+
+    .section-1 .inputs input::placeholder {
+        font-size: 14px;
+    }
+}
+
+/* ---------- SERVICES GRID ---------- */
+
+@media (max-width: 1200px) {
+    .grids {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .section-2 {
+        padding: 20px;
+        height: auto;
+    }
+
+    .section-2 h1 {
+        font-size: 32px;
+    }
+
+    .grids {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        row-gap: 10px;
+    }
+
+    .ride-card h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 500px) {
+    .grids {
+        grid-template-columns: 1fr;
+    }
+
+    .ride-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+}
+
+/* ---------- SPLIT SECTIONS 3,4,5 ---------- */
+
+@media (max-width: 992px) {
+
+    .section-3,
+    .section-4,
+    .section-5 {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        padding: 0 20px;
+        align-items: center;
+    }
+
+    .left h1,
+    .right h1 {
+        font-size: 32px;
+    }
+
+    .left p,
+    .right p {
+        font-size: 18px;
+    }
+
+    .left button,
+    .right button {
+        width: 70%;
+        height: 55px;
+        font-size: 18px;
+    }
+
+    .left hr,
+    .right hr {
+        width: 25%;
+        margin-inline: auto;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .section-6 {
+        height: auto;
+        padding: 40px 10px;
+    }
+
+    .section-6 h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .rapido-and-captain {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .rapido h3,
+    .rapido-captain h3 {
+        font-size: 20px;
+    }
+}
+
+/* ---------- FOOTER ---------- */
+
+@media (max-width: 992px) {
+
+    .logos {
+        flex-wrap: wrap;
+        gap: 20px;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .link-logo {
+        padding-left: 20px;
+    }
+
+    .links {
+        padding: 0 20px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        height: auto;
+    }
+
+    .link,
+    .link-2 {
+        font-size: 14px;
+        padding: 0px;
+    }
+
+    .footer {
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+
+
+    .footer a link{
+        padding: 0px;
+    }
+    .links {
+        grid-template-columns: 1fr;
+    }
+
+    .footer p {
+        font-size: 14px;
+    }
+}
